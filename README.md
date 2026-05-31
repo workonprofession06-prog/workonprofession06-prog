@@ -10,7 +10,7 @@
 
 I am an aspiring Full Stack Web Developer with hands-on experience in building responsive and dynamic web applications using Python, Django, HTML, CSS, JavaScript, Bootstrap, and WordPress.
 
-I have completed a 6 month internship at Mumbai Coding Club, where I worked on real-world projects and gained strong experience in frontend, backend, and database development.
+I have completed a 6th month internship at Mumbai Coding Club, where I worked on real-world projects and gained strong experience in frontend, backend, and database development.
 
 I have built 25+ websites and web applications, including full-stack Django projects, AI-based tools, e-commerce platforms, and business websites.
 
@@ -25,11 +25,11 @@ I have built 25+ websites and web applications, including full-stack Django proj
 
 ## Tech Stack
 
-**Languages:** Python, JavaScript  
+**Languages:** Python, JavaScript, React  
 **Frontend:** HTML, CSS, Bootstrap  
 **Backend:** Django  
-**Database:** PostgreSQL, SQLite  
-**Tools:** Git, GitHub, WordPress  
+**Database:** PostgreSQL, SQLite, MySQL  
+**Tools:** Git, GitHub, WordPress, Tailwind CSS  
 
 
 ## Contact Me
