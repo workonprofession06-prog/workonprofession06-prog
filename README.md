@@ -35,6 +35,6 @@ I have built 25+ websites and web applications, including full-stack Django proj
 ## Contact Me
 
  Email: workonprofession06@gmail.com  
- LinkedIn: https://www.linkedin.com/in/faika-khan-4b467538b/
+ LinkedIn: [Faika Khan] (https://www.linkedin.com/in/faika-khan-4b467538b/)
 
 => Always learning and building new projects to improve my skills.
